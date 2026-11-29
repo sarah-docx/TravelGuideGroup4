@@ -259,7 +259,8 @@ table.hotel-table {
     .audio_Chubu audio {
         width: 100%;
     }
-    /* Footer */
+    
+    /* End of page */
     .flexDiv {
        flex-direction: column;
     }

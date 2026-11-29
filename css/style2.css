@@ -200,3 +200,10 @@ form{
   border: 2px solid #2B2D2E;
   border-radius: 8px;
 }
+.flexDiv {
+    display: flex;
+}
+
+.quarter {
+    flex: 25%;
+}
