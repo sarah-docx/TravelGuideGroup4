@@ -200,7 +200,7 @@ table.hotel-table {
 }
 
 /* RESPONSIVE TO DEVICE SECTION */
-@media screen and (max-width: 650px) {
+@media screen and (max-width: 700px) {
 
     /* Intro + video */
     .video_Chubu {
@@ -259,7 +259,7 @@ table.hotel-table {
     .audio_Chubu audio {
         width: 100%;
     }
-    
+
     /* End of page */
     .flexDiv {
        flex-direction: column;
@@ -280,8 +280,8 @@ form{
   font-family: Tahoma, Verdana, sans-serif;
 }
 .divForm{
-  background-color: #c8c8c8;
-  border: 2px solid #2B2D2E;
+  background-color:  #96D4D4;
+  border: 2px solid #00aaff;
   border-radius: 8px;
 }
 .flexDiv {
