@@ -1,7 +1,7 @@
 /* for the images on page3.html // Cians page */
 /* Cian Portley - student id: 26424932. this is my work. */
 
-
+/*Banner*/
 .banner-container {
   background-image: url('https://www.friend-in-japan.com/wp-content/uploads/2023/04/Chubu-1024x576.png');
   background-size: cover;
@@ -22,7 +22,7 @@ h2, h3 {
     text-align: center;
     padding-bottom: 15px;
 }
-
+/*Paragraphs*/
 .p1 {
     padding: 10px;
     margin: 20px;
@@ -35,7 +35,7 @@ h2, h3 {
     padding: 10px;
     margin: 20px;
 }
-
+/*navigator*/
 .nav {
   list-style-type: none;
   margin: 0;
@@ -59,7 +59,7 @@ h2, h3 {
 .nav li a:hover {
   background-color: #4F4944;
 }
-
+/*The black line in-bwtween sections*/
 hr {
   border: 0;
   height: 3px;
@@ -68,7 +68,7 @@ hr {
 th, td {
   background-color: #96D4D4;
 }
-
+/*The video, audio and the paragraph beside it*/
 .video_Chubu {
     display: flex;
     align-items: center;
@@ -99,7 +99,7 @@ th, td {
 .audio_Chubu audio {
     width: 50%;
 }
-
+/*Attractions Section*/
 .Garden_text, .Fuji_text, .Town_text {
     display: flex;
     align-items: center;
@@ -121,6 +121,7 @@ th, td {
     height: 300px;
     object-fit: cover;
 }
+/*Cards and table for accommodation*/
 .hotel-cards {
     display: flex;
     justify-content: center;
@@ -159,6 +160,7 @@ table.hotel-table {
     border: 1px solid black;
 }
 
+/* Food section */
 .food-cards {
     display: flex;
     justify-content: center;
@@ -182,6 +184,7 @@ table.hotel-table {
     display: inline-block;
     margin: 10px;
 }
+/*Food sections text+ links*/
 .food-para-link {
     display: flex;
     justify-content: center;
@@ -189,16 +192,17 @@ table.hotel-table {
     flex-wrap: wrap;    
     font-size: 20px;
 }
+
 .food-para p{
     text-align: center;
     font-size: 20px;
     margin: -2px 0;
 }
 
-/* RESPONSIVE DESIGN */
+/* RESPONSIVE TO DEVICE SECTION */
 @media screen and (max-width: 650px) {
 
-    /* Intro and video */
+    /* Intro + video */
     .video_Chubu {
         flex-direction: column;
     }
@@ -211,7 +215,7 @@ table.hotel-table {
         height: auto;
     }
 
-    /* Attractions */
+    /* Attractions section */
     .Garden_text, .Fuji_text, .Town_text {
         flex-direction: column;
     }
@@ -245,14 +249,15 @@ table.hotel-table {
         width: 100%;
     }
 
+      /* Hotel table */
+    table.hotel-table {
+        width: 100%;
+        font-size: 12px;
+    }
+
     /* Audio */
     .audio_Chubu audio {
         width: 100%;
     }
 
-    /* Hotel table */
-    table.hotel-table {
-        width: 100%;
-        font-size: 12px;
-    }
 }
