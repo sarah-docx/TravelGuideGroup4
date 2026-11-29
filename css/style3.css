@@ -1,36 +1,29 @@
 /* for the images on page3.html // Cians page */
 /* Cian Portley - student id: 26424932. this is my work. */
 
-
+/*Banner*/
 .banner-container {
   background-image: url('https://www.friend-in-japan.com/wp-content/uploads/2023/04/Chubu-1024x576.png');
   background-size: cover;
   background-position: center;
   position: relative;
-  width: 100%;
-  padding-top: 54%; /* aspect ratio */
-  color: white;
+  padding-top: 54%; 
 }
 body {
     background: linear-gradient(#a8ebfb, #c3eaf7);
     background-repeat: no-repeat;
-    background-position: top;
-    background-attachment: scroll;
     margin: 0;
     padding: 0;
 
 }
-h2 {
+h2, h3 {
     color: black;
     font-size: 30px;
     text-align: center;
     padding-bottom: 15px;
 }
-
+/*Paragraphs*/
 .p1 {
-    color: black;
-    font-size: 20px;
-    text-align: center;
     padding: 10px;
     margin: 20px;
 }
@@ -42,16 +35,7 @@ h2 {
     padding: 10px;
     margin: 20px;
 }
-
-
-.banner-content {
-  position: absolute;
-  top: 30%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  text-align: center;
-}
-
+/*navigator*/
 .nav {
   list-style-type: none;
   margin: 0;
@@ -75,12 +59,7 @@ h2 {
 .nav li a:hover {
   background-color: #4F4944;
 }
-
-.section {
-  padding: 20px;
-  margin: 20px;
-}
-
+/*The black line in-bwtween sections*/
 hr {
   border: 0;
   height: 3px;
@@ -89,7 +68,7 @@ hr {
 th, td {
   background-color: #96D4D4;
 }
-
+/*The video, audio and the paragraph beside it*/
 .video_Chubu {
     display: flex;
     align-items: center;
@@ -120,7 +99,7 @@ th, td {
 .audio_Chubu audio {
     width: 50%;
 }
-
+/*Attractions Section*/
 .Garden_text, .Fuji_text, .Town_text {
     display: flex;
     align-items: center;
@@ -142,6 +121,7 @@ th, td {
     height: 300px;
     object-fit: cover;
 }
+/*Cards and table for accommodation*/
 .hotel-cards {
     display: flex;
     justify-content: center;
@@ -167,7 +147,6 @@ th, td {
 }
 
 table.hotel-table {
-    display: table;
     width: 60%;
     margin-left: auto;
     margin-right: auto;
@@ -180,9 +159,105 @@ table.hotel-table {
     padding: 5px;
     border: 1px solid black;
 }
-h3 {
-    color: black;
-    font-size: 30px;
+
+/* Food section */
+.food-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px auto;
+    width: 90%;
+}
+
+.food-card {
+    width: 33.33%;
     text-align: center;
-    padding-bottom: 15px;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food-card a {
+    display: inline-block;
+    margin: 10px;
+}
+/*Food sections text+ links*/
+.food-para-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;    
+    font-size: 20px;
+}
+
+.food-para p{
+    text-align: center;
+    font-size: 20px;
+    margin: -2px 0;
+}
+
+/* RESPONSIVE TO DEVICE SECTION */
+@media screen and (max-width: 650px) {
+
+    /* Intro + video */
+    .video_Chubu {
+        flex-direction: column;
+    }
+
+    .video_Chubu .p1, #ChubuVideo {
+        width: 100%;
+    }
+
+    #ChubuVideo {
+        height: auto;
+    }
+
+    /* Attractions section */
+    .Garden_text, .Fuji_text, .Town_text {
+        flex-direction: column;
+    }
+
+    .attraction-text {
+        width: 100%;
+    }
+
+    .Garden, .Fuji, .Town {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Hotel cards */
+    .hotel-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hotel-card {
+        width: 100%;
+    }
+
+    /* Food cards */
+    .food-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-card {
+        width: 100%;
+    }
+
+      /* Hotel table */
+    table.hotel-table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    /* Audio */
+    .audio_Chubu audio {
+        width: 100%;
+    }
+
 }
